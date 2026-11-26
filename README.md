@@ -1,10 +1,10 @@
 # Portfólio Pessoal — Luis Fillipe Backer Faria
 
-Portfólio desenvolvido com HTML, CSS e JavaScript para apresentar minha formação, habilidades e projetos na área de Tecnologia da Informação.
+Portfólio desenvolvido com HTML e CSS para apresentar minha formação, habilidades e projetos na área de Tecnologia da Informação.
 
 ## Acessar
 
-[Visualizar portfólio online](https://lfillipebf-ai.github.io/portfolio)
+[Visualizar portfólio online](https://lfillipebf-ai.github.io/portfolio/)
 
 ## Sobre
 
@@ -22,14 +22,13 @@ Foco atual em Python, SQL, análise de dados, automação e desenvolvimento de A
 
 - HTML5
 - CSS3
-- JavaScript
 - Google Fonts
 
 ## Funcionalidades
 
 - Layout responsivo
 - Seções de apresentação, sobre, habilidades, projetos e contato
-- Links para GitHub, LinkedIn e WhatsApp
+- Links para GitHub, LinkedIn e e-mail
 
 ## Autor
 
@@ -37,3 +36,4 @@ Foco atual em Python, SQL, análise de dados, automação e desenvolvimento de A
 
 - [GitHub](https://github.com/lfillipebf-ai)
 - [LinkedIn](https://www.linkedin.com/in/luis-fillipe-backer-faria-bb8101303/)
+- E-mail: lfillipebf@gmail.com
