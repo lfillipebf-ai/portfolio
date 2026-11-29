@@ -1,29 +1,93 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Portfólio de Luis Fillipe Backer Faria, estudante de Sistemas de Informação no 3º período, com foco em Python, SQL, análise de dados, automação e APIs.">
-<meta name="theme-color" content="#0B0F1A">
-<title>Luis Fillipe — Portfólio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{background:#0B0F1A;color:#E8EDF7;font-family:Inter,sans-serif;line-height:1.6}a{color:inherit}nav{position:fixed;z-index:10;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:18px 48px;background:rgba(11,15,26,.9);backdrop-filter:blur(12px);border-bottom:1px solid #1E2740}.logo{font:700 18px 'Space Grotesk';color:#6F9EFF}.nav-links{display:flex;gap:28px;list-style:none}.nav-links a{text-decoration:none;color:#7A8BA8;font-size:14px}.nav-links a:hover{color:#E8EDF7}.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:120px 48px 80px;max-width:1100px;margin:auto}.eyebrow,.label{color:#6F9EFF;font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:600}.eyebrow{margin-bottom:18px}.hero h1{font:700 clamp(42px,7vw,78px)/1.05 'Space Grotesk';margin-bottom:24px}.hero h1 span{color:#6F9EFF}.hero p{max-width:700px;color:#9AA8BF;font-size:18px;margin-bottom:34px}.buttons{display:flex;gap:14px;flex-wrap:wrap}.btn{display:inline-block;padding:12px 24px;border-radius:8px;text-decoration:none;font-size:14px;font-weight:600;border:1px solid #26314A}.primary{background:#4F8EF7;color:#fff;border-color:#4F8EF7}.secondary{color:#E8EDF7}.btn:hover{transform:translateY(-1px)}section{max-width:1100px;margin:auto;padding:90px 48px}.label{margin-bottom:10px}.title{font:700 clamp(28px,4vw,42px)/1.2 'Space Grotesk';margin-bottom:38px}.about{display:grid;grid-template-columns:1.2fr .8fr;gap:50px}.about p{color:#9AA8BF;margin-bottom:16px}.about strong{color:#E8EDF7}.stats{display:grid;grid-template-columns:1fr 1fr;gap:16px}.stat{background:#131929;border:1px solid #1E2740;border-radius:12px;padding:24px;text-align:center}.stat strong{display:block;color:#6F9EFF;font:700 27px 'Space Grotesk'}.stat span{color:#7A8BA8;font-size:12px}.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.skill,.project{background:#131929;border:1px solid #1E2740;border-radius:12px;padding:24px}.skill h3{font:600 17px 'Space Grotesk';margin:10px 0 8px}.skill p,.project p{color:#8D9BB2;font-size:13px}.skill small{display:inline-block;margin-top:14px;color:#6F9EFF}.projects{background:#101624;max-width:none}.projects-inner{max-width:1100px;margin:auto}.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.project.featured{border-color:#304A7A}.project h3{font:600 20px 'Space Grotesk';margin:12px 0 10px}.project a{display:inline-block;margin-top:18px;color:#6F9EFF;text-decoration:none;font-size:13px}.project a:hover{text-decoration:underline}.tag{display:inline-block;font-size:11px;color:#6F9EFF;border:1px solid #304A7A;border-radius:20px;padding:4px 9px}.roadmap{margin-top:24px;padding:20px;border:1px dashed #304A7A;border-radius:12px;color:#8D9BB2;font-size:13px}.contact{display:grid;grid-template-columns:1fr 1fr;gap:50px}.contact p{color:#9AA8BF}.contact-links{display:flex;flex-direction:column;gap:12px}.contact-links a{padding:15px 18px;border:1px solid #1E2740;border-radius:10px;background:#131929;text-decoration:none;font-size:14px}.contact-links a:hover{border-color:#4F8EF7}.form{display:flex;flex-direction:column;gap:12px}.form input,.form textarea{width:100%;background:#131929;border:1px solid #1E2740;color:#E8EDF7;border-radius:8px;padding:12px 14px;font:14px Inter}.form textarea{min-height:120px;resize:vertical}.form button{padding:12px;border:0;border-radius:8px;background:#4F8EF7;color:#fff;font-weight:600;cursor:pointer}footer{text-align:center;padding:35px 20px;border-top:1px solid #1E2740;color:#687791;font-size:12px}@media(max-width:768px){nav{padding:16px 20px}.nav-links{gap:14px;overflow-x:auto;white-space:nowrap}.nav-links a{font-size:12px}.hero,section{padding-left:20px;padding-right:20px}.about,.contact{grid-template-columns:1fr}.skills,.project-grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfólio de Luis Fillipe Backer Faria, estudante de Sistemas de Informação no 3º período, com projetos em Python, SQL, análise de dados e APIs.">
+  <meta name="theme-color" content="#0b1020">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Luis Fillipe Backer Faria | Portfólio">
+  <meta property="og:description" content="Projetos acadêmicos e práticos em Python, SQL, análise de dados e desenvolvimento de APIs.">
+  <title>Luis Fillipe Backer Faria | Portfólio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<nav><a class="logo" href="#inicio">LF.</a><ul class="nav-links"><li><a href="#sobre">Sobre</a></li><li><a href="#habilidades">Habilidades</a></li><li><a href="#projetos">Projetos</a></li><li><a href="#contato">Contato</a></li></ul></nav>
-<header class="hero" id="inicio"><div class="eyebrow">Disponível para estágio</div><h1>Luis Fillipe<br><span>Backer Faria</span></h1><p>Estudante de Sistemas de Informação, atualmente no 3º período, com foco em <strong>Python, SQL, análise de dados, automação e desenvolvimento de APIs</strong>.</p><div class="buttons"><a class="btn primary" href="#projetos">Ver projetos</a><a class="btn secondary" href="#contato">Entrar em contato</a></div></header>
-<section id="sobre"><div class="label">Quem sou</div><h2 class="title">Sobre mim</h2><div class="about"><div><p>Sou estudante de Sistemas de Informação na <strong>UniLaSalle Rio de Janeiro</strong>, atualmente no 3º período.</p><p>Meu foco atual está em <strong>Python, SQL, análise de dados, automação e APIs</strong>. Busco meu primeiro estágio em tecnologia para transformar o conhecimento acadêmico em experiência profissional e evoluir trabalhando em equipe.</p><p>Também mantenho meus projetos anteriores em <strong>Java, Spring Boot e desenvolvimento de sistemas</strong>, mostrando minha evolução e prática com diferentes tecnologias.</p></div><div class="stats"><div class="stat"><strong>Python</strong><span>Foco atual</span></div><div class="stat"><strong>SQL</strong><span>Dados e bancos</span></div><div class="stat"><strong>APIs</strong><span>Backend</span></div><div class="stat"><strong>3º</strong><span>Período</span></div></div></div></section>
-<section id="habilidades"><div class="label">Tecnologias</div><h2 class="title">Habilidades</h2><div class="skills"><article class="skill"><div>🐍</div><h3>Python</h3><p>Scripts, análise de dados, automação e aplicações.</p><small>Foco atual</small></article><article class="skill"><div>📊</div><h3>Análise de Dados</h3><p>Tratamento, exploração e visualização de dados com Python.</p><small>Em desenvolvimento</small></article><article class="skill"><div>🗄️</div><h3>SQL</h3><p>Consultas, JOINs, modelagem relacional e manipulação de dados.</p><small>Em desenvolvimento</small></article><article class="skill"><div>⚙️</div><h3>Automação</h3><p>Scripts para reduzir tarefas repetitivas e gerar resultados.</p><small>Em desenvolvimento</small></article><article class="skill"><div>🔌</div><h3>APIs</h3><p>Experiência acadêmica com APIs REST e backend.</p><small>Em desenvolvimento</small></article><article class="skill"><div>☕</div><h3>Java / Spring</h3><p>Projetos acadêmicos anteriores de backend e APIs REST.</p><small>Experiência acadêmica</small></article></div></section>
-<section class="projects" id="projetos"><div class="projects-inner"><div class="label">Portfólio</div><h2 class="title">Projetos</h2><div class="project-grid">
-<article class="project featured"><span class="tag">Python • Dados</span><h3>📈 Analisador de Dados Financeiros</h3><p>Aplicação em Python com Pandas, SQLite, SQL e Matplotlib para importar transações fictícias, calcular indicadores, gerar relatórios e visualizar despesas e evolução mensal.</p><a href="https://github.com/lfillipebf-ai/analisador-dados-financeiros" target="_blank" rel="noopener noreferrer">Ver no GitHub →</a></article>
-<article class="project featured"><span class="tag">JavaScript • Full Stack</span><h3>🎫 Help Desk</h3><p>Sistema de chamados com React, Node.js, Express e SQLite. Permite abrir, consultar, filtrar, atualizar e excluir chamados, além de acompanhar indicadores por status e prioridade.</p><a href="https://github.com/lfillipebf-ai/help-desk-api" target="_blank" rel="noopener noreferrer">Ver no GitHub →</a></article>
-<article class="project featured"><span class="tag">SQL • Banco de dados</span><h3>🛒 Banco de Dados — Loja E-commerce</h3><p>Modelagem relacional em MySQL com categorias, produtos, clientes, endereços, pedidos, itens e pagamentos, acompanhada de consultas com JOINs, agregações e relatórios comerciais.</p><a href="https://github.com/lfillipebf-ai/Loja-SQL" target="_blank" rel="noopener noreferrer">Ver no GitHub →</a></article>
-</div><div class="roadmap"><strong>Próximos projetos:</strong> automação de relatórios com Python e uma API de gestão de vagas em Python. Eles só entrarão no portfólio quando estiverem implementados e publicados no GitHub.</div></div></section>
-<section id="contato"><div class="label">Vamos conversar</div><h2 class="title">Contato</h2><div class="contact"><div><p>Estou em busca do meu primeiro estágio em TI e aberto a oportunidades nas áreas de desenvolvimento, dados, automação e tecnologia.</p><div class="contact-links" style="margin-top:24px"><a href="mailto:lfillipebf@gmail.com">✉️ lfillipebf@gmail.com</a><a href="https://www.linkedin.com/in/luis-fillipe-backer-faria-bb8101303/" target="_blank" rel="noopener noreferrer">💼 LinkedIn</a><a href="https://github.com/lfillipebf-ai" target="_blank" rel="noopener noreferrer">💻 GitHub</a></div></div><form class="form" action="mailto:lfillipebf@gmail.com" method="post" enctype="text/plain"><input name="nome" placeholder="Seu nome" required><input name="email" type="email" placeholder="Seu e-mail" required><textarea name="mensagem" placeholder="Sua mensagem" required></textarea><button type="submit">Enviar mensagem</button></form></div></section>
-<footer>© 2026 Luis Fillipe Backer Faria • Sistemas de Informação • 3º período</footer>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <nav class="site-nav" aria-label="Navegação principal">
+    <a class="brand" href="#inicio" aria-label="Luis Fillipe, início">LF<span>.</span></a>
+    <ul><li><a href="#sobre">Sobre</a></li><li><a href="#habilidades">Habilidades</a></li><li><a href="#projetos">Projetos</a></li><li><a href="#contato">Contato</a></li></ul>
+  </nav>
+  <main id="conteudo">
+    <header class="hero" id="inicio">
+      <div class="hero-content">
+        <p class="eyebrow">Sistemas de Informação · 3º período</p>
+        <h1>Luis Fillipe<br><span>Backer Faria</span></h1>
+        <p class="hero-copy">Estudante de Sistemas de Informação na UniLaSalle RJ, com foco em <strong>Python, SQL, análise de dados, automação e desenvolvimento de APIs</strong>.</p>
+        <div class="actions"><a class="button button-primary" href="#projetos">Conhecer projetos</a><a class="button button-secondary" href="portfolio-3periodo/index.html">Ver detalhes técnicos</a></div>
+        <p class="availability"><span aria-hidden="true"></span> Em busca da primeira oportunidade de estágio em TI</p>
+      </div>
+      <div class="hero-aside" aria-label="Áreas de interesse"><span>01 / Python</span><span>02 / SQL & Dados</span><span>03 / APIs & Backend</span></div>
+    </header>
+    <section class="section" id="sobre">
+      <p class="section-kicker">Apresentação</p><h2>Sobre mim</h2>
+      <div class="about-grid"><div>
+        <p>Sou estudante de Bacharelado em Sistemas de Informação na <strong>UniLaSalle RJ</strong>, atualmente no 3º período. Busco minha primeira oportunidade de estágio em Tecnologia da Informação.</p>
+        <p>Tenho direcionado meus estudos para Python, SQL, análise de dados e desenvolvimento de APIs. Gosto de transformar conteúdos estudados em projetos que possam ser executados, testados e documentados.</p>
+        <p>Também mantenho projetos acadêmicos em outras tecnologias, como Java, Spring Boot, JavaScript e C, que fazem parte da minha formação.</p>
+      </div><div class="focus-list">
+        <div><span>Foco atual</span><strong>Python e dados</strong></div><div><span>Banco de dados</span><strong>SQL · SQLite · MySQL</strong></div><div><span>Desenvolvimento</span><strong>APIs REST e aplicações</strong></div>
+      </div></div>
+    </section>
+    <section class="section section-muted" id="habilidades">
+      <p class="section-kicker">Conhecimentos aplicados</p><h2>Habilidades</h2>
+      <div class="skill-grid">
+        <article class="skill-card"><span class="skill-number">01</span><h3>Python</h3><p>Scripts, tratamento de dados, automação e organização de aplicações.</p></article>
+        <article class="skill-card"><span class="skill-number">02</span><h3>SQL e bancos de dados</h3><p>Consultas, JOINs, agregações, modelagem relacional e SQLite/MySQL.</p></article>
+        <article class="skill-card"><span class="skill-number">03</span><h3>Análise de dados</h3><p>Pandas, indicadores, relatórios tabulares e visualização com Matplotlib.</p></article>
+        <article class="skill-card"><span class="skill-number">04</span><h3>APIs e backend</h3><p>APIs REST, Node.js, Express e integração com banco de dados.</p></article>
+        <article class="skill-card"><span class="skill-number">05</span><h3>Desenvolvimento web</h3><p>JavaScript, React, HTML e CSS em projetos acadêmicos e práticos.</p></article>
+        <article class="skill-card"><span class="skill-number">06</span><h3>Ferramentas</h3><p>Git, GitHub, Docker Compose, testes automatizados e documentação.</p></article>
+      </div>
+    </section>
+    <section class="section" id="projetos">
+      <p class="section-kicker">Trabalho prático</p><h2>Projetos em destaque</h2>
+      <p class="section-intro">Três projetos selecionados para demonstrar prática com dados, bancos relacionais e desenvolvimento de aplicações.</p>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-topline"><span>01 / Python</span><span class="project-type">Análise de dados</span></div>
+          <h3>Analisador de Dados Financeiros</h3><p>Pipeline em Python que valida e analisa transações fictícias, gera indicadores, relatórios CSV e gráficos, com consultas SQL e testes automatizados.</p>
+          <div class="tags"><span>Python</span><span>Pandas</span><span>SQLite</span><span>SQL</span><span>Pytest</span></div>
+          <a class="text-link" href="https://github.com/lfillipebf-ai/analisador-dados-financeiros" target="_blank" rel="noopener noreferrer">Repositório no GitHub <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project-card">
+          <div class="project-topline"><span>02 / SQL</span><span class="project-type">Banco de dados</span></div>
+          <h3>Banco de Dados — Loja E-commerce</h3><p>Modelo relacional em MySQL com integridade referencial, dados de demonstração, consultas comerciais e scripts de validação.</p>
+          <div class="tags"><span>MySQL</span><span>Modelagem</span><span>JOIN</span><span>Agregações</span></div>
+          <a class="text-link" href="https://github.com/lfillipebf-ai/Loja-SQL" target="_blank" rel="noopener noreferrer">Repositório no GitHub <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project-card">
+          <div class="project-topline"><span>03 / Full stack</span><span class="project-type">API e interface</span></div>
+          <h3>Help Desk</h3><p>Aplicação de chamados com interface React, API REST em Node.js/Express e persistência SQLite, incluindo filtros e indicadores.</p>
+          <div class="tags"><span>React</span><span>Node.js</span><span>Express</span><span>SQLite</span><span>Docker</span></div>
+          <a class="text-link" href="https://github.com/lfillipebf-ai/help-desk-api" target="_blank" rel="noopener noreferrer">Repositório no GitHub <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+      <div class="details-callout"><div><strong>Quer entender como os projetos foram construídos?</strong><p>A página técnica apresenta objetivos, decisões, funcionalidades e validações de cada projeto.</p></div><a class="button button-primary" href="portfolio-3periodo/index.html">Acessar página técnica</a></div>
+    </section>
+    <section class="section section-contact" id="contato">
+      <p class="section-kicker">Contato</p><h2>Vamos conversar?</h2>
+      <div class="contact-grid"><p>Estou em busca da minha primeira oportunidade de estágio em TI e aberto a aprender, colaborar e contribuir em projetos de tecnologia.</p>
+        <div class="contact-links">
+          <a href="mailto:lfillipebf@gmail.com">E-mail <span>lfillipebf@gmail.com ↗</span></a>
+          <a href="https://www.linkedin.com/in/luis-fillipe-backer-faria-bb8101303/" target="_blank" rel="noopener noreferrer">LinkedIn <span>Ver perfil ↗</span></a>
+          <a href="https://github.com/lfillipebf-ai" target="_blank" rel="noopener noreferrer">GitHub <span>Ver repositórios ↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><span>© 2026 Luis Fillipe Backer Faria</span><span>Feito com HTML e CSS</span></footer>
 </body>
 </html>
