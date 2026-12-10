@@ -1,0 +1,47 @@
+name: Cleanup merged branches
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pull-requests: read
+
+concurrency:
+  group: cleanup-merged-branches-${{ github.repository }}
+  cancel-in-progress: true
+
+jobs:
+  cleanup:
+    name: Delete merged and obsolete remote branches
+    runs-on: ubuntu-latest
+    steps:
+      - name: Remove merged branches and closed Dependabot branches
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          open_branches="$(gh api --paginate "repos/$GH_REPO/pulls?state=open&per_page=100" --jq '.[].head.ref')"
+          eligible_branches="$(gh api --paginate "repos/$GH_REPO/pulls?state=closed&per_page=100" --jq '.[] | select(.merged_at != null or .user.login == "dependabot[bot]") | .head.ref' | sort -u)"
+          branch_names="$(gh api --paginate "repos/$GH_REPO/branches?per_page=100" --jq '.[].name')"
+
+          while IFS= read -r branch; do
+            [ -n "$branch" ] || continue
+            [ "$branch" = "main" ] && continue
+
+            if grep -Fxq -- "$branch" <<< "$open_branches"; then
+              echo "Preserving branch with an open PR: $branch"
+              continue
+            fi
+
+            if grep -Fxq -- "$branch" <<< "$eligible_branches"; then
+              echo "Deleting merged/obsolete branch: $branch"
+              gh api --method DELETE "repos/$GH_REPO/git/refs/heads/$branch"
+            else
+              echo "Preserving branch without a verified merged/closed PR: $branch"
+            fi
+          done <<< "$branch_names"
