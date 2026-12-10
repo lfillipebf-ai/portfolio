@@ -58,7 +58,7 @@ A GitHub Actions executa essa validação em alterações enviadas por pull requ
 ## Contato
 
 - [GitHub](https://github.com/lfillipebf-ai)
-- [LinkedIn](https://www.linkedin.com/in/luis-fillipe-backer-faria-bb8101303/)
+- [LinkedIn](https://www.linkedin.com/in/luis-fillipe-backer-faria/)
 - E-mail: lfillipebf@gmail.com
 
 ---
